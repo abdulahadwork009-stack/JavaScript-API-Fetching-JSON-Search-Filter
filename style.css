@@ -21,7 +21,7 @@ body {
 .messageBox {
     width: 95%;
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     margin-top: 10px;
 }
 
@@ -53,4 +53,33 @@ td:hover {
 
 #errorMessage {
     display: none;
+}
+
+.searchBox{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    padding: 5px;
+}
+.searchBox input{
+  width: 40%;
+  padding: 15px 10px;
+  border: none;
+  border-radius: 2px;
+}
+.searchBox button{
+     padding: 15px 20px; 
+    
+     cursor: pointer;
+     border: none;
+      border-radius: 2px;
+      font-weight: bold;
+}
+.searchBox button:hover{
+    background-color: rgb(212, 212, 212);
+}
+.searchBox button:active{
+    background-color: rgb(175, 175, 175);
 }
